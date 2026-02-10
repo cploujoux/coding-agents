@@ -1,0 +1,10 @@
+type = "sandbox"
+name = "expo-template"
+
+[runtime]
+memory = 8192
+[[runtime.ports]]
+name = "expo-web"
+target = 8081
+protocol = "tcp"
+

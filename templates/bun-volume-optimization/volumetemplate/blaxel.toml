@@ -1,0 +1,3 @@
+name = "bun-volume-optimization"
+type = "volume-template"
+defaultSize = 2048

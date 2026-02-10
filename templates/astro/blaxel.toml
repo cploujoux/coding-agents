@@ -1,0 +1,11 @@
+type = "sandbox"
+name = "astro-template"
+
+[runtime]
+memory = 4096
+
+[[runtime.ports]]
+name = "astro-dev"
+target = 4321
+protocol = "tcp"
+

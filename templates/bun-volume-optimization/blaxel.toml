@@ -1,0 +1,16 @@
+name = "bun-volume-optimization"
+type = "sandbox"
+
+[runtime]
+memory = 8192
+[[runtime.ports]]
+name = "astro-dev"
+target = 3000
+protocol = "tcp"
+
+[env]
+NODE_ENV = "development"
+CHOKIDAR_USEPOLLING = "true"
+CHOKIDAR_INTERVAL = "1000"
+FORCE_COLOR = "1"
+__VITE_ADDITIONAL_SERVER_ALLOWED_HOSTS = ".us-west-2.prod.aws.beamlit.net"

@@ -1,0 +1,78 @@
+/* Generated CSS */
+
+:root {
+  /* Default theme variables that can be overwritten by the designer */
+  --_apps---sizes--radius: 0.625rem;
+  --_apps---colors--background: oklch(1 0 0);
+  --_apps---colors--foreground: oklch(0.145 0 0);
+  --_apps---colors--card: oklch(1 0 0);
+  --_apps---colors--card-foreground: oklch(0.145 0 0);
+  --_apps---colors--popover: oklch(1 0 0);
+  --_apps---colors--popover-foreground: oklch(0.145 0 0);
+  --_apps---colors--primary: oklch(0.205 0 0);
+  --_apps---colors--primary-foreground: oklch(0.985 0 0);
+  --_apps---colors--secondary: oklch(0.97 0 0);
+  --_apps---colors--secondary-foreground: oklch(0.205 0 0);
+  --_apps---colors--muted: oklch(0.97 0 0);
+  --_apps---colors--muted-foreground: oklch(0.556 0 0);
+  --_apps---colors--accent: oklch(0.97 0 0);
+  --_apps---colors--accent-foreground: oklch(0.205 0 0);
+  --_apps---colors--destructive: oklch(0.577 0.245 27.325);
+  --_apps---colors--border: oklch(0.922 0 0);
+  --_apps---colors--input: oklch(0.922 0 0);
+  --_apps---colors--ring: oklch(0.708 0 0);
+  --_apps---charts--chart-1: oklch(0.646 0.222 41.116);
+  --_apps---charts--chart-2: oklch(0.6 0.118 184.704);
+  --_apps---charts--chart-3: oklch(0.398 0.07 227.392);
+  --_apps---charts--chart-4: oklch(0.828 0.189 84.429);
+  --_apps---charts--chart-5: oklch(0.769 0.188 70.08);
+  --_apps---sidebar--sidebar: oklch(0.985 0 0);
+  --_apps---sidebar--sidebar-foreground: oklch(0.145 0 0);
+  --_apps---sidebar--sidebar-primary: oklch(0.205 0 0);
+  --_apps---sidebar--sidebar-primary-foreground: oklch(0.985 0 0);
+  --_apps---sidebar--sidebar-accent: oklch(0.97 0 0);
+  --_apps---sidebar--sidebar-accent-foreground: oklch(0.205 0 0);
+  --_apps---sidebar--sidebar-border: oklch(0.922 0 0);
+  --_apps---sidebar--sidebar-ring: oklch(0.708 0 0);
+}
+
+.dark {
+  /* Dark theme variables that can be overwritten by the designer */
+  --_apps---colors--background-dark: oklch(0.145 0 0);
+  --_apps---colors--foreground-dark: oklch(0.985 0 0);
+  --_apps---colors--card-dark: oklch(0.205 0 0);
+  --_apps---colors--card-foreground-dark: oklch(0.985 0 0);
+  --_apps---colors--popover-dark: oklch(0.205 0 0);
+  --_apps---colors--popover-foreground-dark: oklch(0.985 0 0);
+  --_apps---colors--primary: oklch(0.922 0 0);
+  --_apps---colors--primary-foreground: oklch(0.205 0 0);
+  --_apps---colors--secondary-dark: oklch(0.269 0 0);
+  --_apps---colors--secondary-foreground-dark: oklch(0.985 0 0);
+  --_apps---colors--muted-dark: oklch(0.269 0 0);
+  --_apps---colors--muted-foreground-dark: oklch(0.708 0 0);
+  --_apps---colors--accent-dark: oklch(0.269 0 0);
+  --_apps---colors--accent-foreground-dark: oklch(0.985 0 0);
+  --_apps---colors--destructive-dark: oklch(0.704 0.191 22.216);
+  --_apps---colors--border-dark: oklch(1 0 0 / 10%);
+  --_apps---colors--input-dark: oklch(1 0 0 / 15%);
+  --_apps---colors--ring-dark: oklch(0.556 0 0);
+  --_apps---charts--chart-1-dark: oklch(0.488 0.243 264.376);
+  --_apps---charts--chart-2-dark: oklch(0.696 0.17 162.48);
+  --_apps---charts--chart-3-dark: oklch(0.769 0.188 70.08);
+  --_apps---charts--chart-4-dark: oklch(0.627 0.265 303.9);
+  --_apps---charts--chart-5-dark: oklch(0.645 0.246 16.439);
+  --_apps---sidebar--sidebar-dark: oklch(0.205 0 0);
+  --_apps---sidebar--sidebar-foreground-dark: oklch(0.985 0 0);
+  --_apps---sidebar--sidebar-primary-dark: oklch(
+    0.488 0.243 264.376
+  );
+  --_apps---sidebar--sidebar-primary-foreground-dark: oklch(
+    0.985 0 0
+  );
+  --_apps---sidebar--sidebar-accent-dark: oklch(0.269 0 0);
+  --_apps---sidebar--sidebar-accent-foreground-dark: oklch(
+    0.985 0 0
+  );
+  --_apps---sidebar--sidebar-border-dark: oklch(1 0 0 / 10%);
+  --_apps---sidebar--sidebar-ring-dark: oklch(0.556 0 0);
+}
